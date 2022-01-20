@@ -36,7 +36,11 @@ Les milestones seront récupéré directement sur github project de manière tra
 
 ## Github project
 
-Les colonnes du board attendu sont les memes que pour
+Les colonnes du board attendu sont les memes que pour que pour le google sheet et doivent etre leurs reflet.
+D'autres colonne sont attendu et seront à remplir par l'équipe technique : 
+- Informations disponibles
+- Actions
+
 
 # Actions
 
