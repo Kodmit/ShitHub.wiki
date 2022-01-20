@@ -7,8 +7,8 @@ Chaque issus crée aura pour objectif de décrire au mieux une spécification fo
 
 Le contenue de ces items sera directement "aspirer" à partir du google sheet PO et ne devras l'être qu'une fois pour ne pas créer de doublons.
 Le traitement devra soit être : 
-- Automatique : Chaque nouvelle ligne terminé, est upload et convertie en issus sur le github project.
-- Manuelle : Chaque nouvelle ligne terminé est valider manuellement par une ou plusieurs personnes puis upload sur le github project.
+* Automatique : Chaque nouvelle ligne terminé, est upload et convertie en issus sur le github project.
+* Manuelle : Chaque nouvelle ligne terminé est valider manuellement par une ou plusieurs personnes puis upload sur le github project.
 
 ## Github Project
 Chaque issus crée par le google sheet arrivera directement dans une vue determiné du board project : [nom de la vue]
